@@ -27,11 +27,11 @@
   },
   "dependencies": {
     "consola": "^3.2.3",
-    "tronweb": "^6.0.3",
-    "viem": "^2.22.16"
+    "tronweb": "^6.5.2",
+    "viem": "^2.58.8"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2"
   }
 }
